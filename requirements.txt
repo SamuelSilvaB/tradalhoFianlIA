@@ -1,0 +1,14 @@
+
+# Manipulação e análise de dados
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Redes Bayesianas
+pgmpy>=1.0.0
+
+# Visualização de grafos e gráficos
+matplotlib>=3.7.0
+networkx>=3.1
+
+# Interface gráfica
+streamlit>=1.30.0
